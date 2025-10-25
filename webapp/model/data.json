@@ -1,0 +1,507 @@
+{
+  
+  
+  "orders": [
+  {
+    "orderID": "ORD001",
+     "ProductsList": [
+         {"Product":"Laptop", "UnitPrice": 75000, "Quantity": 2,"Total": 150000 },
+         { "Product": "Smartphone", "UnitPrice": 30000, "Quantity": 3, "Total": 90000 },
+        { "Product": "Monitor", "UnitPrice": 12000, "Quantity": 4, "Total": 48000 },
+        { "Product": "Keyboard", "UnitPrice": 1500, "Quantity": 10, "Total": 15000 },
+        { "Product": "Mouse", "UnitPrice": 800, "Quantity": 10, "Total": 8000 },
+        { "Product": "Printer", "UnitPrice": 10000, "Quantity": 1, "Total": 10000 }
+      
+     ],
+     "Employees": [
+    
+  {
+    "Name": "Andrew Fuller",
+    "EmployeeID": "7830",
+    "JobTitle": "Designer",
+    "Phone": "01781234598"
+  }],
+  "ShippingDetails": [
+  {
+    "shipmentId": "SHIP-98765",
+    "carrier": "ShipEx",
+    "trackingNumber": "TRK123456789US",
+    "origin": "Mumbai",
+    "destination": "Hyderabad",
+    "contactPerson": "John Doe",
+    "contactNumber": "+1-212-555-7890",
+    "shippingMethod": "Express",
+    "shippingDate": "22-11-2025",
+    "estimatedDelivery": "24-11-2025",
+    "deliveryStatus": "In Transit"
+  }
+],
+    "orderDate": "21-11-2025            ",
+    "orderId": 7991,
+    "shippingDate": "22-11-2025",
+    "customer": "Berglunds",
+    "priority": "In time",
+    "price": "10000",
+    "currency": "USD",
+    "paymentMethod": "Credit Card",
+    "productId": "P001",
+    
+    "quantity": "2",
+    "unitPrice": "5000",
+    "salesRep": "Anna Svensson"
+  },
+  {
+    "orderID": "ORD002",
+    "ProductsList": [
+  { "Product": "Tablet", "UnitPrice": 25000, "Quantity": 3, "Total": 75000 },
+  { "Product": "Smartwatch", "UnitPrice": 15000, "Quantity": 2, "Total": 30000 },
+  { "Product": "Webcam", "UnitPrice": 5000, "Quantity": 4, "Total": 20000 },
+  { "Product": "Headphones", "UnitPrice": 3500, "Quantity": 6, "Total": 21000 },
+  { "Product": "Speakers", "UnitPrice": 4000, "Quantity": 2, "Total": 8000 },
+  { "Product": "Scanner", "UnitPrice": 12000, "Quantity": 1, "Total": 12000 },
+  { "Product": "Office Desk", "UnitPrice": 10000, "Quantity": 2, "Total": 20000 }
+],
+"Employees": [
+  {
+    "Name": "Nancy Davolio",
+    "EmployeeID": "7831",
+    "JobTitle": "Sales Rep",
+    "Phone": "01781234599"
+  }],
+  "ShippingDetails": [
+  {
+    "shipmentId": "SHIP-98766",
+    "carrier": "BlueDart",
+    "trackingNumber": "TRK987654321IN",
+    "origin": "Delhi",
+    "destination": "Chennai",
+    "contactPerson": "Priya Sharma",
+    "contactNumber": "+91-9876543210",
+    "shippingMethod": "Standard",
+    "shippingDate": "2-11-2025",
+    "estimatedDelivery": "12-11-2025",
+    "deliveryStatus": "Shipped"
+  }
+],
+    "orderDate": "18-11-2025",
+    "orderId": 7918,
+     "shippingDate": "2-11-2025",
+
+    "customer": "Tortuga Restaurante",
+    "priority": "Urgent",
+    "price": "12000",
+    "currency": "EUR",
+    "paymentMethod": "Bank Transfer",
+    "productId": "P002",
+    
+    "quantity": "3",
+    "unitPrice": "4000",
+    "salesRep": "Carlos Mendez"
+  },
+  
+  {
+    "orderID": "ORD003",
+    "ProductsList": [
+  { "Product": "Gaming Console", "UnitPrice": 40000, "Quantity": 2, "Total": 80000 },
+  { "Product": "Bluetooth Speaker", "UnitPrice": 7000, "Quantity": 3, "Total": 21000 },
+  { "Product": "External Hard Drive", "UnitPrice": 6000, "Quantity": 5, "Total": 30000 },
+  { "Product": "Graphics Tablet", "UnitPrice": 8500, "Quantity": 2, "Total": 17000 },
+  { "Product": "Router", "UnitPrice": 2500, "Quantity": 4, "Total": 10000 },
+  { "Product": "Projector", "UnitPrice": 18000, "Quantity": 1, "Total": 18000 },
+  { "Product": "Bookshelf", "UnitPrice": 7500, "Quantity": 3, "Total": 22500 }
+],
+
+"Employees": [
+    {
+      "Name": "Janet Leverling",
+      "EmployeeID": "7832",
+      "JobTitle": "Order Processor",
+      "Phone": "01781234600"
+    }
+  ],
+  "ShippingDetails": [
+  {
+    "shipmentId": "SHIP-98767",
+    "carrier": "FedEx",
+    "trackingNumber": "TRK1122334455US",
+    "origin": "San Francisco",
+    "destination": "Seattle",
+    "contactPerson": "Emily Clark",
+    "contactNumber": "+1-415-555-1234",
+    "shippingMethod": "Overnight",
+    "shippingDate": "06-10-2025",
+    "estimatedDelivery": "2025-10-23T08",
+    "deliveryStatus": "Delivered"
+  }
+],
+
+    "orderDate": "06-11-2025",
+    "orderId": 7375,
+     "shippingDate": "06-10-2025",
+    "customer": "Around the Horn",
+    "priority": "In time",
+    "price": "10370",
+    "currency": "USD",
+    "paymentMethod": "PayPal",
+    "productId": "P003",
+    
+    "quantity": "1",
+    "unitPrice": "10370",
+    "salesRep": "John Taylor"
+  },
+  {
+    "orderID": "ORD004",
+    "ProductsList": [
+  { "Product": "All-in-One PC", "UnitPrice": 65000, "Quantity": 1, "Total": 65000 },
+  { "Product": "Wireless Earbuds", "UnitPrice": 8000, "Quantity": 2, "Total": 16000 },
+  { "Product": "Docking Station", "UnitPrice": 9500, "Quantity": 3, "Total": 28500 },
+  { "Product": "Surge Protector", "UnitPrice": 1200, "Quantity": 5, "Total": 6000 },
+  { "Product": "USB Hub", "UnitPrice": 1500, "Quantity": 4, "Total": 6000 },
+  { "Product": "Label Printer", "UnitPrice": 11000, "Quantity": 1, "Total": 11000 },
+  { "Product": "Filing Cabinet", "UnitPrice": 9000, "Quantity": 2, "Total": 18000 }
+],
+
+"Employees": [
+    {
+      "Name": "Margaret Peacock",
+      "EmployeeID": "7833",
+      "JobTitle": "Logistics Coordinator",
+      "Phone": "01781234601"
+    }
+  ],
+
+  "ShippingDetails": [
+  {
+    "shipmentId": "SHIP-98768",
+    "carrier": "DHL",
+    "trackingNumber": "TRK5566778899DE",
+    "origin": "Berlin",
+    "destination": "Paris",
+    "contactPerson": "Hans Müller",
+    "contactNumber": "+49-30-123456",
+    "shippingMethod": "Express",
+    "shippingDate": "06-10-2025",
+    "estimatedDelivery": "2025-10-21T16",
+    "deliveryStatus": "In Transit"
+  }
+],
+    "orderDate": "21-11-2025",
+    "orderId": 7311,
+     "shippingDate": "06-10-2025",
+    "customer": "Alfreds Futterkiste",
+    "priority": "In time",
+    "price": "1600",
+    "currency": "EUR",
+    "paymentMethod": "Credit Card",
+    "productId": "P004",
+    
+    "quantity": "4",
+    "unitPrice": "400",
+    "salesRep": "Eva Müller"
+  },
+  {
+    "orderID": "ORD005",
+    "ProductsList": [
+  { "Product": "Mini PC", "UnitPrice": 42000, "Quantity": 2, "Total": 84000 },
+  { "Product": "Noise Cancelling Headphones", "UnitPrice": 12000, "Quantity": 1, "Total": 12000 },
+  { "Product": "Portable SSD", "UnitPrice": 7000, "Quantity": 3, "Total": 21000 },
+  { "Product": "Wireless Keyboard", "UnitPrice": 2500, "Quantity": 4, "Total": 10000 },
+  { "Product": "Stylus Pen", "UnitPrice": 1800, "Quantity": 5, "Total": 9000 },
+  { "Product": "Thermal Printer", "UnitPrice": 15000, "Quantity": 1, "Total": 15000 },
+  { "Product": "Ergonomic Chair", "UnitPrice": 8500, "Quantity": 2, "Total": 17000 }
+],
+
+"Employees": [
+    {
+      "Name": "Steven Buchanan",
+      "EmployeeID": "7834",
+      "JobTitle": "Shipping Manager",
+      "Phone": "01781234602"
+    }
+  ],
+
+  "ShippingDetails": [
+  {
+    "shipmentId": "SHIP-98769",
+    "carrier": "UPS",
+    "trackingNumber": "TRK9988776655US",
+    "origin": "Chicago",
+    "destination": "Boston",
+    "contactPerson": "Mike Johnson",
+    "contactNumber": "+1-312-555-7890",
+    "shippingMethod": "2-Day",
+    "shippingDate": "06-11-2025",
+    "estimatedDelivery": "2025-10-22T17",
+    "deliveryStatus": "Pending"
+  }
+],
+    "orderDate": "13-11-2025",
+    "orderId": 6858,
+    "shippingDate": "06-11-2025",
+    "customer": "Tortuga Restaurante",
+    "priority": "In time",
+    "price": "10000",
+    "currency": "EUR",
+    "paymentMethod": "Cash",
+    "productId": "P005",
+    
+    "quantity": "10",
+    "unitPrice": "1000",
+    "salesRep": "Carlos Mendez"
+  },
+  {
+    "orderID": "ORD006",
+    "ProductsList": [
+  { "Product": "VR Headset", "UnitPrice": 38000, "Quantity": 1, "Total": 38000 },
+  { "Product": "Smart Display", "UnitPrice": 16000, "Quantity": 2, "Total": 32000 },
+  { "Product": "Portable Projector", "UnitPrice": 22000, "Quantity": 1, "Total": 22000 },
+  { "Product": "Wireless Charger", "UnitPrice": 3000, "Quantity": 3, "Total": 9000 },
+  { "Product": "Laptop Stand", "UnitPrice": 2000, "Quantity": 4, "Total": 8000 },
+  { "Product": "Barcode Scanner", "UnitPrice": 9500, "Quantity": 2, "Total": 19000 },
+  { "Product": "Standing Desk", "UnitPrice": 12000, "Quantity": 2, "Total": 24000 }
+],
+
+"Employees": [
+    {
+      "Name": "Laura Callahan",
+      "EmployeeID": "7835",
+      "JobTitle": "Procurement Specialist",
+      "Phone": "01781234603"
+    }
+  ],
+"ShippingDetails": [
+  {
+    "shipmentId": "SHIP-98770",
+    "carrier": "India Post",
+    "trackingNumber": "TRKIND123456",
+    "origin": "Kolkata",
+    "destination": "Bangalore",
+    "contactPerson": "Ravi Kumar",
+    "contactNumber": "+91-9830012345",
+    "shippingMethod": "Registered",
+    "shippingDate": "16-11-2025",
+    "estimatedDelivery": "2025-10-24T18",
+    "deliveryStatus": "Shipped"
+  }
+],
+    "orderDate": "13-11-2025",
+    "orderId": 6368,
+    "shippingDate": "16-11-2025",
+    "customer": "Alfreds Futterkiste",
+    "priority": "In time",
+    "price": "10880",
+    "currency": "EUR",
+    "paymentMethod": "Credit Card",
+    "productId": "P006",
+    
+    "quantity": "8",
+    "unitPrice": "1360",
+    "salesRep": "Eva Müller"
+  },
+  {
+    "orderID": "ORD007",
+    "ProductsList": [
+  { "Product": "Smart Thermostat", "UnitPrice": 28000, "Quantity": 1, "Total": 28000 },
+  { "Product": "Fitness Tracker", "UnitPrice": 9000, "Quantity": 2, "Total": 18000 },
+  { "Product": "Smart Light Bulb", "UnitPrice": 1200, "Quantity": 6, "Total": 7200 },
+  { "Product": "HDMI Cable", "UnitPrice": 600, "Quantity": 5, "Total": 3000 },
+  { "Product": "Laptop Sleeve", "UnitPrice": 1500, "Quantity": 3, "Total": 4500 },
+  { "Product": "Document Camera", "UnitPrice": 13000, "Quantity": 1, "Total": 13000 },
+  { "Product": "Whiteboard", "UnitPrice": 7000, "Quantity": 2, "Total": 14000 }
+],
+
+  
+"Employees": [
+    {
+      "Name": "Michael Suyama",
+      "EmployeeID": "7836",
+      "JobTitle": "Warehouse Supervisor",
+      "Phone": "01781234604"
+    }
+  ],
+  "ShippingDetails": [
+  {
+    "shipmentId": "SHIP-98771",
+    "carrier": "TNT",
+    "trackingNumber": "TRKTNT987654",
+    "origin": "Amsterdam",
+    "destination": "Madrid",
+    "contactPerson": "Carlos Ruiz",
+    "contactNumber": "+34-91-555-6789",
+    "shippingMethod": "Economy",
+    "shippingDate": "17-11-2025",
+    "estimatedDelivery": "2025-10-23T15",
+    "deliveryStatus": "In Transit"
+  }
+],
+    "orderDate": "28-11-2025",
+    "orderId": 6189,
+    "shippingDate": "17-11-2025",
+    "customer": "Berglunds",
+    "priority": "In time",
+    "price": "10035",
+    "currency": "USD",
+    "paymentMethod": "Credit Card",
+    "productId": "P007",
+    
+    "quantity": "3",
+    "unitPrice": "3345",
+    "salesRep": "Anna Svensson"
+  },
+  {
+    "orderID": "ORD008",
+    "ProductsList": [
+  { "Product": "Smart Doorbell", "UnitPrice": 15000, "Quantity": 1, "Total": 15000 },
+  { "Product": "E-Reader", "UnitPrice": 11000, "Quantity": 2, "Total": 22000 },
+  { "Product": "Bluetooth Tracker", "UnitPrice": 2500, "Quantity": 4, "Total": 10000 },
+  { "Product": "Cable Organizer", "UnitPrice": 500, "Quantity": 6, "Total": 3000 },
+  { "Product": "Screen Protector", "UnitPrice": 800, "Quantity": 5, "Total": 4000 },
+  { "Product": "Network Switch", "UnitPrice": 8500, "Quantity": 1, "Total": 8500 },
+  { "Product": "Conference Table", "UnitPrice": 18000, "Quantity": 1, "Total": 18000 }
+],
+
+  
+"Employees": [
+    {
+      "Name": "Robert King",
+      "EmployeeID": "7837",
+      "JobTitle": "Inventory Analyst",
+      "Phone": "01781234605"
+    }
+  ],
+"ShippingDetails": [
+  {
+    "shipmentId": "SHIP-98772",
+    "carrier": "Aramex",
+    "trackingNumber": "TRKARX123456",
+    "origin": "Dubai",
+    "destination": "Doha",
+    "contactPerson": "Fatima Al Zahra",
+    "contactNumber": "+971-4-555-1234",
+    "shippingMethod": "Express",
+    "shippingDate": "10-11-2025",
+    "estimatedDelivery": "2025-10-21T18",
+    "deliveryStatus": "Delivered"
+  }
+],
+    "orderDate": "04-12-2025",
+    "orderId": 3115,
+   "shippingDate": "10-11-2025",
+    "customer": "Berglunds",
+    "priority": "Too late",
+    "price": "10456",
+    "currency": "USD",
+    "paymentMethod": "Bank Transfer",
+    "productId": "P008",
+    
+    "quantity": "2",
+    "unitPrice": "5228",
+    "salesRep": "Anna Svensson"
+  },
+  {
+    "orderID": "ORD009",
+    "ProductsList": [
+  { "Product": "Smart Doorbell", "UnitPrice": 15000, "Quantity": 1, "Total": 15000 },
+  { "Product": "E-Reader", "UnitPrice": 11000, "Quantity": 2, "Total": 22000 },
+  { "Product": "Bluetooth Tracker", "UnitPrice": 2500, "Quantity": 4, "Total": 10000 },
+  { "Product": "Cable Organizer", "UnitPrice": 500, "Quantity": 6, "Total": 3000 },
+  { "Product": "Screen Protector", "UnitPrice": 800, "Quantity": 5, "Total": 4000 },
+  { "Product": "Network Switch", "UnitPrice": 8500, "Quantity": 1, "Total": 8500 },
+  { "Product": "Conference Table", "UnitPrice": 18000, "Quantity": 1, "Total": 18000 }
+],
+
+  
+"Employees": [
+    {
+      "Name": "Anne Dodsworth",
+      "EmployeeID": "7838",
+      "JobTitle": "Customer Service Rep",
+      "Phone": "01781234606"
+    }
+  ],
+
+  "ShippingDetails": [
+  {
+    "shipmentId": "SHIP-98773",
+    "carrier": "Delhivery",
+    "trackingNumber": "TRKDEL123456",
+    "origin": "Pune",
+    "destination": "Ahmedabad",
+    "contactPerson": "Neha Patel",
+    "contactNumber": "+91-9825012345",
+    "shippingMethod": "Standard",
+    "shippingDate": "19-11-2025",
+    "estimatedDelivery": "2025-10-26T17",
+    "deliveryStatus": "Shipped"
+  }
+],
+    "orderDate": "27-10-2025",
+    "orderId": 2686,
+    "shippingDate": "19-11-2025",
+    "customer": "Bottom-Dollar Markets",
+    "priority": "In time",
+    "price": "10000",
+    "currency": "USD",
+    "paymentMethod": "PayPal",
+    "productId": "P009",
+    
+    "quantity": "2",
+    "unitPrice": "5000",
+    "salesRep": "Michael Lee"
+  },
+  {
+    "orderID": "ORD0010",
+    "ProductsList": [
+  { "Product": "Smart Plug", "UnitPrice": 2200, "Quantity": 3, "Total": 6600 },
+  { "Product": "Digital Photo Frame", "UnitPrice": 9500, "Quantity": 2, "Total": 19000 },
+  { "Product": "Laptop Cooling Pad", "UnitPrice": 1800, "Quantity": 4, "Total": 7200 },
+  { "Product": "USB-C Adapter", "UnitPrice": 1200, "Quantity": 5, "Total": 6000 },
+  { "Product": "Wireless Presenter", "UnitPrice": 3500, "Quantity": 2, "Total": 7000 },
+  { "Product": "Smart Lock", "UnitPrice": 14000, "Quantity": 1, "Total": 14000 },
+  { "Product": "Mobile Workstation Cart", "UnitPrice": 16000, "Quantity": 1, "Total": 16000 }
+],
+
+  
+"Employees": [
+    {
+      "Name": "Jackie Chan",
+      "EmployeeID": "7839",
+      "JobTitle": "Fulfillment Associate",
+      "Phone": "01781234607"
+    }
+  ],
+"ShippingDetails": [
+  {
+    "shipmentId": "SHIP-98774",
+    "carrier": "Ecom Express",
+    "trackingNumber": "TRKECOM123456",
+    "origin": "Lucknow",
+    "destination": "Jaipur",
+    "contactPerson": "Amit Singh",
+    "contactNumber": "+91-9415012345",
+    "shippingMethod": "Express",
+    "shippingDate": "15-11-2025",
+    "estimatedDelivery": "2025-10-24",
+    "deliveryStatus": "In Transit"
+  }
+],
+    "orderDate": "21-11-2025",
+    "orderId": 828,
+    "shippingDate": "15-11-2025",
+    "customer": "Around the Horn",
+    "priority": "In time",
+    "price": "1980",
+    "currency": "USD",
+    "paymentMethod": "Cash",
+    "productId": "P010",
+    
+    "quantity": "6",
+    "unitPrice": "330",
+    "salesRep": "John Taylor"
+  }
+  
+]
+
+
+}
+  

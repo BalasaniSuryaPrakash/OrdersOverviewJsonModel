@@ -1,0 +1,113 @@
+<mvc:View
+    controllerName="project1.controller.DetailView"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns:f="sap.ui.layout.form"
+    xmlns:l="sap.ui.layout"
+    xmlns="sap.m"
+    xmlns:core="sap.ui.core"
+    xmlns:semantic="sap.f.semantic">
+
+    <Page id="idPage" title="{i18n>title}">
+        <content>
+
+            <semantic:SemanticPage id="page">
+            <semantic:titleHeading>
+                <Title id="idOrder" text="Order Information"></Title>
+            </semantic:titleHeading>
+                <semantic:headerContent>
+                    <l:HorizontalLayout id="idHorizontalLayout">
+                        <l:VerticalLayout id="idVerticalLayoutLeft"  class="sapUiMediumMarginEnd">
+                            <ObjectAttribute id="idOrderedDate" title="Ordered Date" text="{JSONModel>orderDate}" />
+                            <ObjectAttribute id="idPriority" title="Priority" text="{JSONModel>priority}" />
+                            <ObjectAttribute id="idCustomer" title="Customer" text="{JSONModel>customer}" />
+                        </l:VerticalLayout>
+                        <l:VerticalLayout id="idVerticalLayoutRight">
+                            <ObjectAttribute id="idOrderId" title="Order ID" text="{JSONModel>orderId}" />
+                            <ObjectAttribute id="idProductId" title="Product ID" text="{JSONModel>productId}" />
+                            <ObjectAttribute id="idPricing" title="Pricing" text="Qty: {JSONModel>quantity}, Unit Price: {JSONModel>unitPrice} {JSONModel>currency}" />
+                            <ObjectAttribute id="idPaymentMethod" title="Payment Method" text="{JSONModel>paymentMethod}" />
+                            <ObjectAttribute id="idSalesRep" title="Sales Representative" text="{JSONModel>salesRep}" />
+                        </l:VerticalLayout>
+                    </l:HorizontalLayout>
+                </semantic:headerContent>
+
+                <IconTabBar id="idIconTabBar">
+                    <items>
+                        <IconTabFilter id="idTabShipping" icon="sap-icon://shipping-status">
+                            <l:VerticalLayout id="idShippingLayout" width="100%">
+                                <l:content>
+                                    <VBox id="idVBoxShippingDetails" items="{JSONModel>ShippingDetails}">
+                                        <List id="idShippingList" headerText="Shipping Details" mode="SingleSelectMaster">
+                                            <DisplayListItem id="idShipmentId" label="Shipment ID" value="{JSONModel>shipmentId}" />
+                                            <DisplayListItem id="idCarrier" label="Carrier" value="{JSONModel>carrier}" />
+                                            <DisplayListItem id="idTrackingNumber" label="Tracking Number" value="{JSONModel>trackingNumber}" />
+                                            <DisplayListItem id="idOrigin" label="Origin" value="{JSONModel>origin}" />
+                                            <DisplayListItem id="idDestination" label="Destination" value="{JSONModel>destination}" />
+                                            <DisplayListItem id="idContactPerson" label="Contact Person" value="{JSONModel>contactPerson}" />
+                                            <DisplayListItem id="idContactNumber" label="Contact Number" value="{JSONModel>contactNumber}" />
+                                            <DisplayListItem id="idShippingMethod" label="Shipping Method" value="{JSONModel>shippingMethod}" />
+                                            <DisplayListItem id="idShippingDate" label="Shipping Date" value="{JSONModel>shippingDate}" />
+                                            <DisplayListItem id="idEstimatedDelivery" label="Estimated Delivery" value="{JSONModel>estimatedDelivery}" />
+                                            <DisplayListItem id="idDeliveryStatus" label="Delivery Status" value="{JSONModel>deliveryStatus}" />
+                                        </List>
+                                    </VBox>
+                                </l:content>
+                            </l:VerticalLayout>
+                        </IconTabFilter>
+
+                        <IconTabFilter id="idTabSupplier" icon="sap-icon://employee">
+                            <VBox id="idVBoxEmployees" items="{JSONModel>Employees}">
+                                <f:SimpleForm id="SimpleFormProcessorInfo"
+                                    editable="false"
+                                    layout="ResponsiveGridLayout"
+                                    title="Order Processor">
+                                    <f:content>
+                                        <core:Title id="idTitleDetails" text="Details" />
+                                        <Label id="idLabelNameEmp" text="Name"/>
+                                        <Text id="idTextNameEmp" text="{JSONModel>Name}" />
+                                        <Label id="idLabelEmpID" text="Employee ID" />
+                                        <Text id="idTextEmpID" text="{JSONModel>EmployeeID}" />
+                                        <Label id="idLabelJobTitle" text="Job Title" />
+                                        <Text id="idTextJobTitle" text="{JSONModel>JobTitle}" />
+                                        <Label id="idLabelPhone" text="Phone" />
+                                        <Text id="idTextPhone" text="{JSONModel>Phone}" />    
+                                    </f:content>
+                                </f:SimpleForm>
+                            </VBox>
+
+                            <Label id="idLabelProductFilter" text="Product" />
+                            <Input id="idInputProductFilter" width="200px" liveChange="onFilter" />
+
+                            <Table id="idMTable" items="{JSONModel>ProductsList}">
+                                <columns>
+                                    <Column id="idMTableColProduct">
+                                        <Text id="idMTableTxtProduct" text="Product" />
+                                    </Column>
+                                    <Column id="idMTableColUnitPrice">
+                                        <Text id="idMTableTxtUnitPrice" text="Unit Price" />
+                                    </Column>
+                                    <Column id="idMTableColQuantity">
+                                        <Text id="idMTableTxtQuantity" text="Quantity" />
+                                    </Column>
+                                    <Column id="idMTableColTotal">
+                                        <Text id="idMTableTxtTotal" text="Total" />
+                                    </Column>
+                                </columns>
+                                <items>
+                                    <ColumnListItem id="idMTableRowItem">
+                                        <cells>
+                                            <Text id="idMTableCellProduct" text="{JSONModel>Product}" />
+                                            <Text id="idMTableCellUnitPrice" text="{JSONModel>UnitPrice}" />
+                                            <Text id="idMTableCellQuantity" text="{JSONModel>Quantity}" />
+                                            <Text id="idMTableCellTotal" text="{JSONModel>Total}" />
+                                        </cells>
+                                    </ColumnListItem>
+                                </items>
+                            </Table>
+                        </IconTabFilter>
+                    </items>
+                </IconTabBar>
+            </semantic:SemanticPage>
+        </content>
+    </Page>
+</mvc:View>

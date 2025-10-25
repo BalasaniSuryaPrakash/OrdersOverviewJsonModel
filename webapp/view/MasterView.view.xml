@@ -1,0 +1,50 @@
+<mvc:View
+    controllerName="project1.controller.MasterView"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns:f="sap.ui.layout.form"
+    xmlns="sap.m">
+
+    <Page id="newIdPage" title="{i18n>title}">
+        <content>
+            <List id="newIdList" items="{JSONModel>/orders}" headerText="Orders" mode="SingleSelectMaster" selectionChange="onSelChange">
+                <headerToolbar>
+                    <Toolbar id="newIdToolbar">
+                        <Text id="newIdOrdersTitle" text="Orders"/>
+                        <ToolbarSpacer id="newIdSpacer"/>
+                        <SearchField id="newIdSearchField" width="30%" liveChange="onSearch"/>
+                        <Button id="newIdSortAscBtn" icon="sap-icon://sort-ascending" press="sortAsc"/>
+                        <Button id="newIdSortDescBtn" icon="sap-icon://sort-descending" press="sortDesc"/>
+                    </Toolbar>
+                </headerToolbar>
+               
+                <items>
+                    <ObjectListItem
+                        id="newIdOrderItem"
+                        title="{JSONModel>customer}"
+                        number="Order {JSONModel>orderId}">
+
+                        <attributes>
+                            <ObjectAttribute
+                                id="newIdOrderDateAttr"
+                                title="Order Date"
+                                text="{JSONModel>orderDate}" />
+                                
+                            <ObjectAttribute
+                                id="newIdShippedDateAttr"
+                                title="Shipped Date"
+                                text="{JSONModel>shippingDate}" />
+                        </attributes>
+
+                        <firstStatus>
+                            <ObjectStatus
+                                id="newIdPriorityStatus"
+                                text="{JSONModel>priority}"
+                                state="{path: 'JSONModel>priority', formatter: '.formatter.getPriorityColor'}" />
+                        </firstStatus>
+
+                    </ObjectListItem>
+                </items>
+            </List>
+        </content>
+    </Page>
+</mvc:View>

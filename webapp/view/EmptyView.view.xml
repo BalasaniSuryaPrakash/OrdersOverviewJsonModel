@@ -1,0 +1,15 @@
+<mvc:View
+    controllerName="project1.controller.EmptyView"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns:f="sap.ui.layout.form"
+    xmlns="sap.m">
+
+    <Page id="page3" title="Empty View">
+        <content>
+            <Image width="100%" height="100%" src="https://adrdaily.com/wp-content/uploads/2018/01/mining-employment.jpg"></Image>
+
+
+            
+        </content>
+    </Page>
+</mvc:View>
