@@ -3,11 +3,11 @@ sap.ui.define([], function () {
     return {
         getPriorityColor: function (priority) {
             switch (priority) {
-                case "Urgent":
+                case "Failed":
                     return "Error"; 
-                case "In time":
+                case "In Time":
                     return "Success"; 
-                case "Too late":
+                case "Late":
                     return "Warning";
                 default:
                     return "None"; 

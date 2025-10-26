@@ -16,7 +16,7 @@
      "Employees": [
     
   {
-    "Name": "Andrew Fuller",
+    "Name": "Amit",
     "EmployeeID": "7830",
     "JobTitle": "Designer",
     "Phone": "01781234598"
@@ -36,16 +36,36 @@
     "deliveryStatus": "In Transit"
   }
 ],
+"CustomerInfo": [
+  {
+    "Name": "Amit Sharma",
+    "Phone": "9876543210",
+    "Email": "amit.sharma@example.com",
+    "Address": "123 MG Road, Delhi",
+    "PreferredPaymentMethod": "Credit Card"
+  }
+],
+"DeliveryBoyInfo":[ {
+    "Name": "Ravi Kumar",
+    "Phone": "+91-9876543210",
+    "Email": "ravi.kumar@example.com",
+    "VehicleNumber": "KA03AB1234",
+    "DeliveryZone": "MG Road",
+    "ShiftTiming": "9:00 AM - 6:00 PM",
+    "Rating": "4.7",
+    "AssignedOrders": 12,
+    "Status": "Active"
+}],
     "orderDate": "21-11-2025            ",
     "orderId": 7991,
     "shippingDate": "22-11-2025",
-    "customer": "Berglunds",
-    "priority": "In time",
+    "reason":"Product arrived at local warehouse on time",
+    "deliveryTiming": "In Time",
     "price": "10000",
     "currency": "USD",
     "paymentMethod": "Credit Card",
     "productId": "P001",
-    
+     "Name": "Amit Sharma",
     "quantity": "2",
     "unitPrice": "5000",
     "salesRep": "Anna Svensson"
@@ -63,7 +83,7 @@
 ],
 "Employees": [
   {
-    "Name": "Nancy Davolio",
+    "Name": "Ravi",
     "EmployeeID": "7831",
     "JobTitle": "Sales Rep",
     "Phone": "01781234599"
@@ -83,15 +103,35 @@
     "deliveryStatus": "Shipped"
   }
 ],
+"CustomerInfo": [
+  {
+    "Name": "Neha Verma",
+    "Phone": "9123456780",
+    "Email": "neha.verma@example.com",
+    "Address": "45 Residency Road, Bangalore",
+    "PreferredPaymentMethod": "UPI"
+  }
+],
+"DeliveryBoyInfo":[ {
+    "Name": "Amit Sharma",
+    "Phone": "+91-9988776655",
+    "Email": "amit.sharma@example.com",
+    "VehicleNumber": "KA05CD5678",
+    "DeliveryZone": "Residency Road",
+    "ShiftTiming": "10:00 AM - 7:00 PM",
+    "Rating": "4.5",
+    "AssignedOrders": 9,
+    "Status": "Active"
+}],
     "orderDate": "18-11-2025",
     "orderId": 7918,
      "shippingDate": "2-11-2025",
-
-    "customer": "Tortuga Restaurante",
-    "priority": "Urgent",
+    "Name": "Neha Verma",
+   "reason":"Customer canceled the order",
+    "deliveryTiming": "Failed",
     "price": "12000",
     "currency": "EUR",
-    "paymentMethod": "Bank Transfer",
+    "paymentMethod": "UPI",
     "productId": "P002",
     
     "quantity": "3",
@@ -113,7 +153,7 @@
 
 "Employees": [
     {
-      "Name": "Janet Leverling",
+      "Name": "Neha",
       "EmployeeID": "7832",
       "JobTitle": "Order Processor",
       "Phone": "01781234600"
@@ -134,17 +174,36 @@
     "deliveryStatus": "Delivered"
   }
 ],
-
+"CustomerInfo": [
+  {
+    "Name": "Ravi Kumar",
+    "Phone": "9988776655",
+    "Email": "ravi.kumar@example.com",
+    "Address": "78 Park Street, Kolkata",
+    "PreferredPaymentMethod": "Cash"
+  }
+],
+"DeliveryBoyInfo":[ {
+    "Name": "Suresh Reddy",
+    "Phone": "+91-9123456789",
+    "Email": "suresh.reddy@example.com",
+    "VehicleNumber": "KA01EF9012",
+    "DeliveryZone": "Park Street",
+    "ShiftTiming": "8:00 AM - 5:00 PM",
+    "Rating": "4.8",
+    "AssignedOrders": 15,
+    "Status": "Active"
+}],
     "orderDate": "06-11-2025",
     "orderId": 7375,
      "shippingDate": "06-10-2025",
-    "customer": "Around the Horn",
-    "priority": "In time",
+   "reason":"Product arrived at local warehouse on time",
+    "deliveryTiming": "In Time",
     "price": "10370",
     "currency": "USD",
-    "paymentMethod": "PayPal",
+    "paymentMethod": "Cash",
     "productId": "P003",
-    
+    "Name": "Ravi Kumar",
     "quantity": "1",
     "unitPrice": "10370",
     "salesRep": "John Taylor"
@@ -163,7 +222,7 @@
 
 "Employees": [
     {
-      "Name": "Margaret Peacock",
+      "Name": "Anita",
       "EmployeeID": "7833",
       "JobTitle": "Logistics Coordinator",
       "Phone": "01781234601"
@@ -185,16 +244,36 @@
     "deliveryStatus": "In Transit"
   }
 ],
+"CustomerInfo": [
+  {
+    "Name": "Pooja Reddy",
+    "Phone": "9090909090",
+    "Email": "pooja.reddy@example.com",
+    "Address": "12 Jubilee Hills, Hyderabad",
+    "PreferredPaymentMethod": "Debit Card"
+  }
+], 
+"DeliveryBoyInfo":[ {
+    "Name": "Manoj Das",
+    "Phone": "+91-9876123456",
+    "Email": "manoj.das@example.com",
+    "VehicleNumber": "KA02GH3456",
+    "DeliveryZone": "Jubilee Hills",
+    "ShiftTiming": "11:00 AM - 8:00 PM",
+    "Rating": "4.3",
+    "AssignedOrders": 7,
+    "Status": "Inactive"
+}],
     "orderDate": "21-11-2025",
     "orderId": 7311,
      "shippingDate": "06-10-2025",
-    "customer": "Alfreds Futterkiste",
-    "priority": "In time",
+  "reason":"Product arrived at local warehouse on time",
+    "deliveryTiming": "In Time",
     "price": "1600",
     "currency": "EUR",
-    "paymentMethod": "Credit Card",
+    "paymentMethod": "Debit Card",
     "productId": "P004",
-    
+    "Name": "Pooja Reddy",
     "quantity": "4",
     "unitPrice": "400",
     "salesRep": "Eva Müller"
@@ -213,7 +292,7 @@
 
 "Employees": [
     {
-      "Name": "Steven Buchanan",
+      "Name": "Rahul",
       "EmployeeID": "7834",
       "JobTitle": "Shipping Manager",
       "Phone": "01781234602"
@@ -235,16 +314,36 @@
     "deliveryStatus": "Pending"
   }
 ],
+"CustomerInfo": [
+  {
+    "Name": "Karthik Iyer",
+    "Phone": "9812345678",
+    "Email": "karthik.iyer@example.com",
+    "Address": "34 Anna Nagar, Chennai",
+    "PreferredPaymentMethod": "Net Banking"
+  }
+],
+"DeliveryBoyInfo":[ {
+    "Name": "Deepak Mehta",
+    "Phone": "+91-9012345678",
+    "Email": "deepak.mehta@example.com",
+    "VehicleNumber": "KA04IJ7890",
+    "DeliveryZone": "Anna Nagar",
+    "ShiftTiming": "7:00 AM - 4:00 PM",
+    "Rating": "4.9",
+    "AssignedOrders": 18,
+    "Status": "Active"
+}],
     "orderDate": "13-11-2025",
     "orderId": 6858,
     "shippingDate": "06-11-2025",
-    "customer": "Tortuga Restaurante",
-    "priority": "In time",
+   "reason":"Product arrived at local warehouse on time",
+    "deliveryTiming": "In Time",
     "price": "10000",
     "currency": "EUR",
-    "paymentMethod": "Cash",
+    "paymentMethod": "Net Banking",
     "productId": "P005",
-    
+    "Name": "Karthik Iyer",
     "quantity": "10",
     "unitPrice": "1000",
     "salesRep": "Carlos Mendez"
@@ -263,7 +362,7 @@
 
 "Employees": [
     {
-      "Name": "Laura Callahan",
+      "Name": "Priya",
       "EmployeeID": "7835",
       "JobTitle": "Procurement Specialist",
       "Phone": "01781234603"
@@ -284,16 +383,35 @@
     "deliveryStatus": "Shipped"
   }
 ],
+"CustomerInfo": [
+  {
+    "Name": "Divya Joshi",
+    "Phone": "9871234560",
+    "Email": "divya.joshi@example.com",
+    "Address": "56 FC Road, Pune",
+    "PreferredPaymentMethod": "Credit Card"
+  }
+],"DeliveryBoyInfo":[ {
+    "Name": "Kiran Patil",
+    "Phone": "+91-9345678901",
+    "Email": "kiran.patil@example.com",
+    "VehicleNumber": "KA06KL1234",
+    "DeliveryZone": "FC Road",
+    "ShiftTiming": "12:00 PM - 9:00 PM",
+    "Rating": "4.6",
+    "AssignedOrders": 10,
+    "Status": "Active"
+}],
     "orderDate": "13-11-2025",
     "orderId": 6368,
     "shippingDate": "16-11-2025",
-    "customer": "Alfreds Futterkiste",
-    "priority": "In time",
+   "reason":"Product arrived at local warehouse on time",
+    "deliveryTiming": "In Time",
     "price": "10880",
     "currency": "EUR",
     "paymentMethod": "Credit Card",
     "productId": "P006",
-    
+    "Name": "Divya Joshi",
     "quantity": "8",
     "unitPrice": "1360",
     "salesRep": "Eva Müller"
@@ -313,7 +431,7 @@
   
 "Employees": [
     {
-      "Name": "Michael Suyama",
+      "Name": "Kiran",
       "EmployeeID": "7836",
       "JobTitle": "Warehouse Supervisor",
       "Phone": "01781234604"
@@ -334,16 +452,36 @@
     "deliveryStatus": "In Transit"
   }
 ],
+"CustomerInfo": [
+  {
+    "Name": "Suresh Patil",
+    "Phone": "9765432109",
+    "Email": "suresh.patil@example.com",
+    "Address": "89 Civil Lines, Nagpur",
+    "PreferredPaymentMethod": "Credit Card"
+  }
+],
+"DeliveryBoyInfo":[ {
+    "Name": "Arjun Nair",
+    "Phone": "+91-9988001122",
+    "Email": "arjun.nair@example.com",
+    "VehicleNumber": "KA07MN5678",
+    "DeliveryZone": "Civil Lines",
+    "ShiftTiming": "6:00 AM - 3:00 PM",
+    "Rating": "4.4",
+    "AssignedOrders": 11,
+    "Status": "Active"
+}],
     "orderDate": "28-11-2025",
     "orderId": 6189,
     "shippingDate": "17-11-2025",
-    "customer": "Berglunds",
-    "priority": "In time",
+   "reason":"Product arrived at local warehouse on time",
+    "deliveryTiming": "In Time",
     "price": "10035",
     "currency": "USD",
     "paymentMethod": "Credit Card",
     "productId": "P007",
-    
+    "Name": "Suresh Patil",
     "quantity": "3",
     "unitPrice": "3345",
     "salesRep": "Anna Svensson"
@@ -363,7 +501,7 @@
   
 "Employees": [
     {
-      "Name": "Robert King",
+      "Name": "Deepa",
       "EmployeeID": "7837",
       "JobTitle": "Inventory Analyst",
       "Phone": "01781234605"
@@ -384,16 +522,36 @@
     "deliveryStatus": "Delivered"
   }
 ],
+"CustomerInfo": [
+  {
+    "Name": "Lakshmi Menon",
+    "Phone": "9654321098",
+    "Email": "lakshmi.menon@example.com",
+    "Address": "101 MG Road, Kochi",
+    "PreferredPaymentMethod": "Bank Transfer"
+  }
+],
+"DeliveryBoyInfo":[ {
+    "Name": "Vikram Singh",
+    "Phone": "+91-9876540000",
+    "Email": "vikram.singh@example.com",
+    "VehicleNumber": "KA08OP9012",
+    "DeliveryZone": "MG Road",
+    "ShiftTiming": "2:00 PM - 11:00 PM",
+    "Rating": "4.2",
+    "AssignedOrders": 8,
+    "Status": "Inactive"
+}],
     "orderDate": "04-12-2025",
     "orderId": 3115,
    "shippingDate": "10-11-2025",
-    "customer": "Berglunds",
-    "priority": "Too late",
+   "reason":"The item was temporarily out of stock due to high demand, which caused a delay in processing your order.",
+    "deliveryTiming": "Late",
     "price": "10456",
     "currency": "USD",
     "paymentMethod": "Bank Transfer",
     "productId": "P008",
-    
+    "Name": "Lakshmi Menon",
     "quantity": "2",
     "unitPrice": "5228",
     "salesRep": "Anna Svensson"
@@ -413,7 +571,7 @@
   
 "Employees": [
     {
-      "Name": "Anne Dodsworth",
+      "Name": "Vijay",
       "EmployeeID": "7838",
       "JobTitle": "Customer Service Rep",
       "Phone": "01781234606"
@@ -435,16 +593,37 @@
     "deliveryStatus": "Shipped"
   }
 ],
+"CustomerInfo": [
+  {
+    "Name": "Manoj Singh",
+    "Phone": "9543210987",
+    "Email": "manoj.singh@example.com",
+    "Address": "67 Sector 22, Noida",
+    "PreferredPaymentMethod": "Debit Card"
+  }
+],
+"DeliveryBoyInfo":[ {
+    "Name": "Rahul Verma",
+    "Phone": "+91-9090909090",
+    "Email": "rahul.verma@example.com",
+    "VehicleNumber": "KA09QR3456",
+    "DeliveryZone": "Sector 22",
+    "ShiftTiming": "10:00 AM - 7:00 PM",
+    "Rating": "4.1",
+    "AssignedOrders": 6,
+    "Status": "Active"
+}],
+
     "orderDate": "27-10-2025",
     "orderId": 2686,
     "shippingDate": "19-11-2025",
-    "customer": "Bottom-Dollar Markets",
-    "priority": "In time",
+   "reason":"Product arrived at local warehouse on time",
+    "deliveryTiming": "In Time",
     "price": "10000",
     "currency": "USD",
-    "paymentMethod": "PayPal",
+    "paymentMethod": "Debit Card",
     "productId": "P009",
-    
+    "Name": "Manoj Singh",
     "quantity": "2",
     "unitPrice": "5000",
     "salesRep": "Michael Lee"
@@ -464,7 +643,7 @@
   
 "Employees": [
     {
-      "Name": "Jackie Chan",
+      "Name": "Sneha",
       "EmployeeID": "7839",
       "JobTitle": "Fulfillment Associate",
       "Phone": "01781234607"
@@ -485,16 +664,36 @@
     "deliveryStatus": "In Transit"
   }
 ],
+"CustomerInfo": [
+  {
+    "Name": "Geeta Desai",
+    "Phone": "9432109876",
+    "Email": "geeta.desai@example.com",
+    "Address": "88 Camp Area, Ahmedabad",
+    "PreferredPaymentMethod": "Cash"
+  }
+],
+"DeliveryBoyInfo":[ {
+    "Name": "Naveen Joshi",
+    "Phone": "+91-9123454321",
+    "Email": "naveen.joshi@example.com",
+    "VehicleNumber": "KA10ST7890",
+    "DeliveryZone": "Camp Area",
+    "ShiftTiming": "1:00 PM - 10:00 PM",
+    "Rating": "4.0",
+    "AssignedOrders": 5,
+    "Status": "Active"
+}],
     "orderDate": "21-11-2025",
     "orderId": 828,
     "shippingDate": "15-11-2025",
-    "customer": "Around the Horn",
-    "priority": "In time",
+    "reason":"Product arrived at local warehouse on time",
+    "deliveryTiming": "In Time",
     "price": "1980",
     "currency": "USD",
     "paymentMethod": "Cash",
     "productId": "P010",
-    
+    "Name": "Geeta Desai",
     "quantity": "6",
     "unitPrice": "330",
     "salesRep": "John Taylor"

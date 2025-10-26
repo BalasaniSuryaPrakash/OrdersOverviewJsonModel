@@ -9,6 +9,7 @@ sap.ui.define([
     return Controller.extend("project1.controller.DetailView", {
          formatter: formatter,
         onInit: function () {
+            
             this.getOwnerComponent().getRouter()
                 .getRoute("RouteDetailView")
                 .attachPatternMatched(this.onPatternMatched, this);

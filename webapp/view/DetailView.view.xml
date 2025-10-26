@@ -7,10 +7,17 @@
     xmlns:core="sap.ui.core"
     xmlns:semantic="sap.f.semantic">
 
-    <Page id="idPage" title="{i18n>title}">
+    <Page id="idPage">
         <content>
 
             <semantic:SemanticPage id="page">
+            
+<semantic:closeAction>
+    <semantic:CloseAction
+        id="closeColumn"
+        press=".onCloseDetailPress"/>
+</semantic:closeAction>
+
             <semantic:titleHeading>
                 <Title id="idOrder" text="Order Information"></Title>
             </semantic:titleHeading>
@@ -18,8 +25,9 @@
                     <l:HorizontalLayout id="idHorizontalLayout">
                         <l:VerticalLayout id="idVerticalLayoutLeft"  class="sapUiMediumMarginEnd">
                             <ObjectAttribute id="idOrderedDate" title="Ordered Date" text="{JSONModel>orderDate}" />
-                            <ObjectAttribute id="idPriority" title="Priority" text="{JSONModel>priority}" />
-                            <ObjectAttribute id="idCustomer" title="Customer" text="{JSONModel>customer}" />
+                            <ObjectAttribute id="idPriority" title="Delivery Timing Status" text="{JSONModel>deliveryTiming}" />
+                            <ObjectAttribute id="idDeliveryReason" title="Reason" text="{JSONModel>reason}"/>
+
                         </l:VerticalLayout>
                         <l:VerticalLayout id="idVerticalLayoutRight">
                             <ObjectAttribute id="idOrderId" title="Order ID" text="{JSONModel>orderId}" />
@@ -33,7 +41,7 @@
 
                 <IconTabBar id="idIconTabBar">
                     <items>
-                        <IconTabFilter id="idTabShipping" icon="sap-icon://shipping-status">
+                        <IconTabFilter id="idTabShipping" icon="sap-icon://cargo-train">
                             <l:VerticalLayout id="idShippingLayout" width="100%">
                                 <l:content>
                                     <VBox id="idVBoxShippingDetails" items="{JSONModel>ShippingDetails}">
@@ -105,8 +113,76 @@
                                 </items>
                             </Table>
                         </IconTabFilter>
+                        <IconTabFilter id="idTabEmp" icon="sap-icon://customer">
+                            <VBox id="idcBox" items="{JSONModel>CustomerInfo}">
+                                <f:SimpleForm id="idcFrm"
+                                    editable="true"
+                                    layout="ResponsiveGridLayout"
+                                    title="Customer Info">
+                                    <f:content>
+                                        <core:Title id="idcusTtl" text="Details" />
+
+                                        <Label id="idcusNam" text="Name" />
+                                        <Text id="idcusTxN" text="{JSONModel>Name}" />
+
+                                        <Label id="idcusPhn" text="Phone" />
+                                        <Text id="idcusTxP" text="{JSONModel>Phone}" />
+
+                                        <Label id="idcusEml" text="Email" />
+                                        <Text id="idcusTxE" text="{JSONModel>Email}" />
+
+                                        <Label id="idcusAdr" text="Address" />
+                                        <Text id="idcusTxA" text="{JSONModel>Address}" />
+
+                                        <Label id="idcusPay" text="Preferred Payment Method" />
+                                        <Text id="idcusTxM" text="{JSONModel>PreferredPaymentMethod}" />
+                                    </f:content>
+                                </f:SimpleForm>
+                            </VBox>
+                        </IconTabFilter>
+                        <IconTabFilter id="tabDel" icon="sap-icon://shipping-status">
+                            <VBox id="vboxDel" items="{JSONModel>DeliveryBoyInfo}">
+                                <f:SimpleForm id="formDel"
+                                    editable="true"
+                                    layout="ResponsiveGridLayout"
+                                    title="Delivery Boy Info">
+                                    <f:content>
+                                        <core:Title id="ttlDel" text="Details" />
+
+                                        <Label id="lblNam" text="Name" />
+                                        <Text id="txtNam" text="{JSONModel>Name}" />
+
+                                        <Label id="lblPhn" text="Phone" />
+                                        <Text id="txtPhn" text="{JSONModel>Phone}" />
+
+                                        <Label id="lblEml" text="Email" />
+                                        <Text id="txtEml" text="{JSONModel>Email}" />
+
+                                        <Label id="lblVeh" text="Vehicle Number" />
+                                        <Text id="txtVeh" text="{JSONModel>VehicleNumber}" />
+
+                                        <Label id="lblZon" text="Delivery Zone" />
+                                        <Text id="txtZon" text="{JSONModel>DeliveryZone}" />
+
+                                        <Label id="lblSft" text="Shift Timing" />
+                                        <Text id="txtSft" text="{JSONModel>ShiftTiming}" />
+
+                                        <Label id="lblRat" text="Rating" />
+                                        <Text id="txtRat" text="{JSONModel>Rating}" />
+
+                                        <Label id="lblOrd" text="Assigned Orders" />
+                                        <Text id="txtOrd" text="{JSONModel>AssignedOrders}" />
+
+                                        <Label id="lblSts" text="Status" />
+                                        <Text id="txtSts" text="{JSONModel>Status}" />
+                                    </f:content>
+                                </f:SimpleForm>
+                            </VBox>
+                        </IconTabFilter>
                     </items>
+                        
                 </IconTabBar>
+                
             </semantic:SemanticPage>
         </content>
     </Page>

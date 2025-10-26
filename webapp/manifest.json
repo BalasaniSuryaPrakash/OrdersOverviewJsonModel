@@ -82,13 +82,13 @@
           "name": "RouteMasterView",
           "pattern": ":?query:",
           "target": [
-            "","TargetMasterView"
+            "TargetMasterView"
           ]
         },
         {
           "name": "RouteDetailView",
           "pattern": "DetailView/{index}",
-          "target": ["TargetDetailView","TargetMasterView"]
+          "target": ["TargetDetailView"]
         }
         
       ],
@@ -96,18 +96,18 @@
         "TargetMasterView": {
           "id": "MasterView",
           "name": "MasterView",
-          "controlAggregation": "masterPages"
+          "controlAggregation": "pages"
           
         },
         "TargetDetailView": {
           "id": "DetailView",
           "name": "DetailView",
-          "controlAggregation": "detailPages"
+          "controlAggregation": "pages"
         },
         "TargetEmptyView": {
-          "id": "DetailView",
-          "name": "DetailView",
-          "controlAggregation": "detailPages"
+          "id": "EmptyView",
+          "name": "EmptyView",
+          "controlAggregation": "pages"
           
         }
       }

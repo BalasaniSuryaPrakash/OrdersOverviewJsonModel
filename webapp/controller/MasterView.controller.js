@@ -15,18 +15,18 @@ sap.ui.define([
             var value = oEvent.getParameter("newValue");
             var aFilters = [];
             if (value !== "") {
-                var oFilter = new Filter("customer", FilterOperator.Contains, value);
+                var oFilter = new Filter("Name", FilterOperator.Contains, value);
                 aFilters.push(oFilter);
             }
             this.getView().byId("newIdList").getBinding("items").filter(aFilters);
         },
         sortAsc:function(){
-            var oSorter=new Sorter("customer",false);
+            var oSorter=new Sorter("orderId",false);
             this.getView().byId("newIdList").getBinding("items").sort(oSorter);
         },
         
         sortDesc:function(){
-            var oSorter=new Sorter("customer",true);
+            var oSorter=new Sorter("orderId",true);
             this.getView().byId("newIdList").getBinding("items").sort(oSorter);
         },
         

@@ -1,26 +1,33 @@
 <mvc:View
     controllerName="project1.controller.MasterView"
     xmlns:mvc="sap.ui.core.mvc"
-    xmlns:f="sap.ui.layout.form"
-    xmlns="sap.m">
+    xmlns:ff="sap.ui.layout.form"
+    xmlns="sap.m" xmlns:f="sap.f">
 
-    <Page id="newIdPage" title="{i18n>title}">
+    <Page id="newIdPage">
         <content>
-            <List id="newIdList" items="{JSONModel>/orders}" headerText="Orders" mode="SingleSelectMaster" selectionChange="onSelChange">
+            <List
+                id="newIdList"
+                items="{JSONModel>/orders}"
+                headerText="Orders"
+                mode="SingleSelectMaster"
+                selectionChange="onSelChange">
+
                 <headerToolbar>
                     <Toolbar id="newIdToolbar">
                         <Text id="newIdOrdersTitle" text="Orders"/>
                         <ToolbarSpacer id="newIdSpacer"/>
+                        <Text id="searchLabel" text="Customer Name"/>
                         <SearchField id="newIdSearchField" width="30%" liveChange="onSearch"/>
                         <Button id="newIdSortAscBtn" icon="sap-icon://sort-ascending" press="sortAsc"/>
                         <Button id="newIdSortDescBtn" icon="sap-icon://sort-descending" press="sortDesc"/>
                     </Toolbar>
                 </headerToolbar>
-               
+
                 <items>
                     <ObjectListItem
                         id="newIdOrderItem"
-                        title="{JSONModel>customer}"
+                        title="{JSONModel>Name}"
                         number="Order {JSONModel>orderId}">
 
                         <attributes>
@@ -28,7 +35,6 @@
                                 id="newIdOrderDateAttr"
                                 title="Order Date"
                                 text="{JSONModel>orderDate}" />
-                                
                             <ObjectAttribute
                                 id="newIdShippedDateAttr"
                                 title="Shipped Date"
@@ -36,10 +42,11 @@
                         </attributes>
 
                         <firstStatus>
-                            <ObjectStatus
+                            
+                          <ObjectStatus
                                 id="newIdPriorityStatus"
-                                text="{JSONModel>priority}"
-                                state="{path: 'JSONModel>priority', formatter: '.formatter.getPriorityColor'}" />
+                                text="{JSONModel>deliveryTiming}"
+                                state="{path: 'JSONModel>deliveryTiming', formatter: '.formatter.getPriorityColor'}" />
                         </firstStatus>
 
                     </ObjectListItem>
