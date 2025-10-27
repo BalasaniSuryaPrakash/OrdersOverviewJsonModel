@@ -12,11 +12,11 @@
 
             <semantic:SemanticPage id="page">
             
-<semantic:closeAction>
-    <semantic:CloseAction
-        id="closeColumn"
-        press=".onCloseDetailPress"/>
-</semantic:closeAction>
+                <semantic:closeAction>
+                    <semantic:CloseAction
+                        id="closeColumn"
+                        press=".onCloseDetailPress"/>
+                </semantic:closeAction>
 
             <semantic:titleHeading>
                 <Title id="idOrder" text="Order Information"></Title>
@@ -32,9 +32,8 @@
                         <l:VerticalLayout id="idVerticalLayoutRight">
                             <ObjectAttribute id="idOrderId" title="Order ID" text="{JSONModel>orderId}" />
                             <ObjectAttribute id="idProductId" title="Product ID" text="{JSONModel>productId}" />
-                            <ObjectAttribute id="idPricing" title="Pricing" text="Qty: {JSONModel>quantity}, Unit Price: {JSONModel>unitPrice} {JSONModel>currency}" />
+                            <ObjectAttribute id="idPricing" title="Pricing" text="Unit Price: {JSONModel>unitPrice} {JSONModel>currency}" />
                             <ObjectAttribute id="idPaymentMethod" title="Payment Method" text="{JSONModel>paymentMethod}" />
-                            <ObjectAttribute id="idSalesRep" title="Sales Representative" text="{JSONModel>salesRep}" />
                         </l:VerticalLayout>
                     </l:HorizontalLayout>
                 </semantic:headerContent>

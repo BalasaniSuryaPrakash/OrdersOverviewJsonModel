@@ -26,6 +26,10 @@ sap.ui.define([
             });
         },
 
+        onCloseDetailPress:function(){
+            this.getOwnerComponent().getRouter().navTo("RouteMasterView");
+        },
+
         onFilter: function () {
             var aFilter = [];
             var ProductName = this.getView().byId("idInputProductFilter").getValue();
@@ -40,3 +44,6 @@ sap.ui.define([
         }
     });
 });
+
+
+

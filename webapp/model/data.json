@@ -66,9 +66,9 @@
     "paymentMethod": "Credit Card",
     "productId": "P001",
      "Name": "Amit Sharma",
-    "quantity": "2",
-    "unitPrice": "5000",
-    "salesRep": "Anna Svensson"
+    
+    "unitPrice": "5000"
+    
   },
   {
     "orderID": "ORD002",
@@ -134,9 +134,9 @@
     "paymentMethod": "UPI",
     "productId": "P002",
     
-    "quantity": "3",
-    "unitPrice": "4000",
-    "salesRep": "Carlos Mendez"
+   
+    "unitPrice": "4000"
+    
   },
   
   {
@@ -204,9 +204,8 @@
     "paymentMethod": "Cash",
     "productId": "P003",
     "Name": "Ravi Kumar",
-    "quantity": "1",
-    "unitPrice": "10370",
-    "salesRep": "John Taylor"
+  
+    "unitPrice": "10370"
   },
   {
     "orderID": "ORD004",
@@ -274,9 +273,8 @@
     "paymentMethod": "Debit Card",
     "productId": "P004",
     "Name": "Pooja Reddy",
-    "quantity": "4",
-    "unitPrice": "400",
-    "salesRep": "Eva Müller"
+    
+    "unitPrice": "400"
   },
   {
     "orderID": "ORD005",
@@ -344,9 +342,8 @@
     "paymentMethod": "Net Banking",
     "productId": "P005",
     "Name": "Karthik Iyer",
-    "quantity": "10",
-    "unitPrice": "1000",
-    "salesRep": "Carlos Mendez"
+   
+    "unitPrice": "1000"
   },
   {
     "orderID": "ORD006",
@@ -412,9 +409,8 @@
     "paymentMethod": "Credit Card",
     "productId": "P006",
     "Name": "Divya Joshi",
-    "quantity": "8",
-    "unitPrice": "1360",
-    "salesRep": "Eva Müller"
+   
+    "unitPrice": "1360"
   },
   {
     "orderID": "ORD007",
@@ -482,9 +478,8 @@
     "paymentMethod": "Credit Card",
     "productId": "P007",
     "Name": "Suresh Patil",
-    "quantity": "3",
-    "unitPrice": "3345",
-    "salesRep": "Anna Svensson"
+   
+    "unitPrice": "3345"
   },
   {
     "orderID": "ORD008",
@@ -552,9 +547,8 @@
     "paymentMethod": "Bank Transfer",
     "productId": "P008",
     "Name": "Lakshmi Menon",
-    "quantity": "2",
-    "unitPrice": "5228",
-    "salesRep": "Anna Svensson"
+  
+    "unitPrice": "5228"
   },
   {
     "orderID": "ORD009",
@@ -624,9 +618,7 @@
     "paymentMethod": "Debit Card",
     "productId": "P009",
     "Name": "Manoj Singh",
-    "quantity": "2",
-    "unitPrice": "5000",
-    "salesRep": "Michael Lee"
+    "unitPrice": "5000"
   },
   {
     "orderID": "ORD0010",
@@ -694,9 +686,8 @@
     "paymentMethod": "Cash",
     "productId": "P010",
     "Name": "Geeta Desai",
-    "quantity": "6",
-    "unitPrice": "330",
-    "salesRep": "John Taylor"
+   
+    "unitPrice": "330"
   }
   
 ]
